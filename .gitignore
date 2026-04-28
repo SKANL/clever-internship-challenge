@@ -1,3 +1,4 @@
 bin/
 obj/
-desafioClever.Tests/
+desafioClever.Tests/bin/
+desafioClever.Tests/obj/

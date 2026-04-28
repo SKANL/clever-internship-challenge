@@ -30,7 +30,7 @@ La solución prioriza claridad, separación de responsabilidades y una experienc
 │   ├── IChallenge.cs
 │   ├── IntegerSortChallenge.cs
 │   └── PalindromeChallenge.cs
-├── desafioClever.Tests/
+├── desafioClever.Tests/Test
 │   ├── E2E/
 │   ├── Functional/
 │   ├── Integration/
